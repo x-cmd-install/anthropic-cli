@@ -38,22 +38,22 @@ Total: **95,713** lines of code across **560** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 748 · **Forks**: 130 · **Open issues**: 0 · **Contributors**: 25
+- **Stars**: 750 · **Forks**: 132 · **Open issues**: 0 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 64 · **Open PRs**: 19 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 845
+- **Releases**: 77 · **Merged PRs**: 64 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 845
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 14 | 0 | 5 | 0 | 0 | 192 |
-| last60d | 2026-09-29 | 28 | 3 | 7 | 0 | 0 | 361 |
-| 90d | 2026-08-30 | 36 | 12 | 10 | 0 | 0 | 471 |
-| last180d | 2026-06-01 | 59 | 36 | 15 | 0 | 0 | 611 |
-| 360d | 2025-12-03 | 77 | 64 | 19 | 0 | 0 | 773 |
-| last720d | 2024-12-08 | 77 | 64 | 19 | 0 | 0 | 845 |
+| 30d | 2026-10-30 | 14 | 0 | 6 | 0 | 0 | 121 |
+| last60d | 2026-09-30 | 28 | 1 | 8 | 0 | 0 | 328 |
+| 90d | 2026-08-31 | 36 | 12 | 11 | 0 | 0 | 447 |
+| last180d | 2026-06-02 | 59 | 36 | 16 | 0 | 0 | 597 |
+| 360d | 2025-12-04 | 77 | 64 | 20 | 0 | 0 | 773 |
+| last720d | 2024-12-09 | 77 | 64 | 20 | 0 | 0 | 845 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for anthropic-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:40:18Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:49:05Z._
