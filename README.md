@@ -14,11 +14,11 @@ x install anthropic-cli
 
 ## Code insight
 
-Total: **95,713** lines of code across **560** files in the top 5 languages.
+Total: **101,814** lines of code across **584** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 92,400 | 6,792 | 8,731 | 495 |
+| Go | 98,501 | 6,880 | 9,199 | 519 |
 | Yaml | 1,399 | 186 | 15 | 43 |
 | Sh | 1,007 | 285 | 71 | 8 |
 | Bash | 324 | 50 | 82 | 12 |
@@ -32,58 +32,58 @@ Total: **95,713** lines of code across **560** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `sandboxes-v0.1.1` (2026-11-24)
-- **Last commit**: 2026-11-24
+- **Latest**: `v2.15.0` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 752 · **Forks**: 133 · **Open issues**: 0 · **Contributors**: 25
+- **Stars**: 753 · **Forks**: 133 · **Open issues**: 0 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 64 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 845
+- **Releases**: 79 · **Merged PRs**: 64 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 867
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 14 | 0 | 6 | 0 | 0 | 121 |
-| last60d | 2026-10-01 | 26 | 1 | 8 | 0 | 0 | 328 |
-| 90d | 2026-09-01 | 36 | 12 | 11 | 0 | 0 | 447 |
-| last180d | 2026-06-03 | 59 | 36 | 16 | 0 | 0 | 597 |
-| 360d | 2025-12-05 | 77 | 64 | 20 | 0 | 0 | 773 |
-| last720d | 2024-12-10 | 77 | 64 | 20 | 0 | 0 | 845 |
+| 30d | 2026-11-01 | 16 | 0 | 6 | 0 | 0 | 139 |
+| last60d | 2026-10-02 | 28 | 1 | 8 | 0 | 0 | 346 |
+| 90d | 2026-09-02 | 37 | 11 | 11 | 0 | 0 | 465 |
+| last180d | 2026-06-04 | 61 | 36 | 16 | 0 | 0 | 615 |
+| 360d | 2025-12-06 | 79 | 64 | 20 | 0 | 0 | 791 |
+| last720d | 2024-12-11 | 79 | 64 | 20 | 0 | 0 | 867 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ant_2.14.0_checksums.txt](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_checksums.txt) | 2.2 KiB | `other` |
-| [ant_2.14.0_linux_386.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_386.apk) | 13.3 MiB | `other` |
-| [ant_2.14.0_linux_386.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_386.deb) | 12.7 MiB | `other` |
-| [ant_2.14.0_linux_386.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_386.pkg.tar.zst) | 12.0 MiB | `other` |
-| [ant_2.14.0_linux_386.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_386.rpm) | 12.7 MiB | `other` |
-| [ant_2.14.0_linux_386.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_386.tar.gz) | 12.7 MiB | `native/unknown` |
-| [ant_2.14.0_linux_amd64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_amd64.apk) | 14.1 MiB | `native/linux/x64` |
-| [ant_2.14.0_linux_amd64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_amd64.deb) | 13.5 MiB | `native/linux/x64` |
-| [ant_2.14.0_linux_amd64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_amd64.pkg.tar.zst) | 12.8 MiB | `native/linux/x64` |
-| [ant_2.14.0_linux_amd64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_amd64.rpm) | 13.5 MiB | `native/linux/x64` |
-| [ant_2.14.0_linux_amd64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_amd64.tar.gz) | 13.5 MiB | `native/linux/x64` |
-| [ant_2.14.0_linux_arm64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_arm64.apk) | 13.0 MiB | `native/linux/arm64` |
-| [ant_2.14.0_linux_arm64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_arm64.deb) | 12.5 MiB | `native/linux/arm64` |
-| [ant_2.14.0_linux_arm64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_arm64.pkg.tar.zst) | 11.8 MiB | `native/linux/arm64` |
-| [ant_2.14.0_linux_arm64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_arm64.rpm) | 12.5 MiB | `native/linux/arm64` |
-| [ant_2.14.0_linux_arm64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_arm64.tar.gz) | 12.5 MiB | `native/linux/arm64` |
-| [ant_2.14.0_linux_armv6.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_armv6.apk) | 13.2 MiB | `native/linux/arm` |
-| [ant_2.14.0_linux_armv6.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_armv6.deb) | 12.7 MiB | `native/linux/arm` |
-| [ant_2.14.0_linux_armv6.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_armv6.rpm) | 12.7 MiB | `native/linux/arm` |
-| [ant_2.14.0_linux_armv6.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_linux_armv6.tar.gz) | 12.7 MiB | `native/linux/arm` |
-| [ant_2.14.0_macos_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_macos_amd64.zip) | 14.3 MiB | `native/darwin/x64` |
-| [ant_2.14.0_macos_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_macos_arm64.zip) | 13.2 MiB | `native/darwin/arm64` |
-| [ant_2.14.0_windows_386.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_windows_386.zip) | 13.3 MiB | `native/win/x64` |
-| [ant_2.14.0_windows_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_windows_amd64.zip) | 13.9 MiB | `native/win/x64` |
-| [ant_2.14.0_windows_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.14.0/ant_2.14.0_windows_arm64.zip) | 12.6 MiB | `native/win/arm64` |
+| [ant_2.15.0_checksums.txt](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_checksums.txt) | 2.2 KiB | `other` |
+| [ant_2.15.0_linux_386.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_386.apk) | 13.7 MiB | `other` |
+| [ant_2.15.0_linux_386.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_386.deb) | 13.1 MiB | `other` |
+| [ant_2.15.0_linux_386.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_386.pkg.tar.zst) | 12.3 MiB | `other` |
+| [ant_2.15.0_linux_386.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_386.rpm) | 13.1 MiB | `other` |
+| [ant_2.15.0_linux_386.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_386.tar.gz) | 13.1 MiB | `native/unknown` |
+| [ant_2.15.0_linux_amd64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_amd64.apk) | 14.6 MiB | `native/linux/x64` |
+| [ant_2.15.0_linux_amd64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_amd64.deb) | 13.9 MiB | `native/linux/x64` |
+| [ant_2.15.0_linux_amd64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_amd64.pkg.tar.zst) | 13.2 MiB | `native/linux/x64` |
+| [ant_2.15.0_linux_amd64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_amd64.rpm) | 14.0 MiB | `native/linux/x64` |
+| [ant_2.15.0_linux_amd64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_amd64.tar.gz) | 14.0 MiB | `native/linux/x64` |
+| [ant_2.15.0_linux_arm64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_arm64.apk) | 13.4 MiB | `native/linux/arm64` |
+| [ant_2.15.0_linux_arm64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_arm64.deb) | 12.9 MiB | `native/linux/arm64` |
+| [ant_2.15.0_linux_arm64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_arm64.pkg.tar.zst) | 12.2 MiB | `native/linux/arm64` |
+| [ant_2.15.0_linux_arm64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_arm64.rpm) | 12.9 MiB | `native/linux/arm64` |
+| [ant_2.15.0_linux_arm64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_arm64.tar.gz) | 12.9 MiB | `native/linux/arm64` |
+| [ant_2.15.0_linux_armv6.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_armv6.apk) | 13.6 MiB | `native/linux/arm` |
+| [ant_2.15.0_linux_armv6.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_armv6.deb) | 13.1 MiB | `native/linux/arm` |
+| [ant_2.15.0_linux_armv6.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_armv6.rpm) | 13.1 MiB | `native/linux/arm` |
+| [ant_2.15.0_linux_armv6.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_linux_armv6.tar.gz) | 13.1 MiB | `native/linux/arm` |
+| [ant_2.15.0_macos_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_macos_amd64.zip) | 14.8 MiB | `native/darwin/x64` |
+| [ant_2.15.0_macos_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_macos_arm64.zip) | 13.7 MiB | `native/darwin/arm64` |
+| [ant_2.15.0_windows_386.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_windows_386.zip) | 13.7 MiB | `native/win/x64` |
+| [ant_2.15.0_windows_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_windows_amd64.zip) | 14.4 MiB | `native/win/x64` |
+| [ant_2.15.0_windows_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.15.0/ant_2.15.0_windows_arm64.zip) | 13.0 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -94,4 +94,4 @@ Install metadata for anthropic-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:10:32Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:43Z._
