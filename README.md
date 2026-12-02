@@ -48,12 +48,12 @@ Total: **101,814** lines of code across **584** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 16 | 0 | 6 | 0 | 0 | 139 |
-| last60d | 2026-10-02 | 28 | 1 | 8 | 0 | 0 | 346 |
-| 90d | 2026-09-02 | 37 | 11 | 11 | 0 | 0 | 465 |
-| last180d | 2026-06-04 | 61 | 36 | 16 | 0 | 0 | 615 |
-| 360d | 2025-12-06 | 79 | 64 | 20 | 0 | 0 | 791 |
-| last720d | 2024-12-11 | 79 | 64 | 20 | 0 | 0 | 867 |
+| 30d | 2026-11-02 | 16 | 0 | 6 | 0 | 0 | 139 |
+| last60d | 2026-10-03 | 28 | 1 | 8 | 0 | 0 | 346 |
+| 90d | 2026-09-03 | 37 | 11 | 11 | 0 | 0 | 465 |
+| last180d | 2026-06-05 | 61 | 36 | 16 | 0 | 0 | 615 |
+| 360d | 2025-12-07 | 79 | 64 | 20 | 0 | 0 | 791 |
+| last720d | 2024-12-12 | 79 | 64 | 20 | 0 | 0 | 867 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for anthropic-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:43Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:56:39Z._
