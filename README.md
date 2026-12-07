@@ -38,7 +38,7 @@ Total: **102,226** lines of code across **586** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 762 · **Forks**: 133 · **Open issues**: 0 · **Contributors**: 25
+- **Stars**: 763 · **Forks**: 133 · **Open issues**: 0 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **102,226** lines of code across **586** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 14 | 0 | 6 | 0 | 0 | 113 |
-| last60d | 2026-10-07 | 29 | 0 | 8 | 0 | 0 | 325 |
-| 90d | 2026-09-07 | 36 | 10 | 11 | 0 | 0 | 463 |
-| last180d | 2026-06-09 | 62 | 35 | 16 | 0 | 0 | 625 |
-| 360d | 2025-12-11 | 80 | 64 | 20 | 0 | 0 | 812 |
-| last720d | 2024-12-16 | 80 | 64 | 20 | 0 | 0 | 890 |
+| 30d | 2026-11-07 | 12 | 0 | 6 | 0 | 0 | 113 |
+| last60d | 2026-10-08 | 28 | 0 | 8 | 0 | 0 | 325 |
+| 90d | 2026-09-08 | 36 | 10 | 11 | 0 | 0 | 463 |
+| last180d | 2026-06-10 | 60 | 34 | 16 | 0 | 0 | 625 |
+| 360d | 2025-12-12 | 80 | 64 | 20 | 0 | 0 | 812 |
+| last720d | 2024-12-17 | 80 | 64 | 20 | 0 | 0 | 890 |
 
 ## Release assets
 
@@ -85,6 +85,10 @@ Total: **102,226** lines of code across **586** files in the top 5 languages.
 | [ant_2.16.0_windows_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.16.0/ant_2.16.0_windows_amd64.zip) | 14.5 MiB | `native/win/x64` |
 | [ant_2.16.0_windows_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.16.0/ant_2.16.0_windows_arm64.zip) | 13.1 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/anthropic-cli). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for anthropic-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `anthropic-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +98,4 @@ Install metadata for anthropic-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:18:51Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:24:43Z._
