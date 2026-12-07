@@ -4,9 +4,21 @@
   visiblename: anthropic-cli-bin
   version: 1.42.0
   origversion: 1.42.0-1
-  status: unique
+  status: outdated
   summary: The official CLI for the Claude API (ant)
   maintainers:
     - dariobanfi@aur
   licenses:
     - MIT
+- repo: freebsd
+  srcname: misc/anthropic-cli
+  binname: anthropic-cli
+  visiblename: misc/anthropic-cli
+  version: 2.15.0
+  origversion: null
+  status: newest
+  summary: Command line tool for the Claude API
+  maintainers:
+    - kbowling@freebsd.org
+  categories:
+    - misc
