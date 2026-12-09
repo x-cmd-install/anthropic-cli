@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2262,
       "digest": "sha256:792510fb556759a8dfe8e1d630c668a71caac698fc7ff27cd61ca0ede52ffb4b",
-      "download_count": 376,
+      "download_count": 947,
       "created_at": "2026-12-07T19:00:30Z",
       "updated_at": "2026-12-07T19:00:31Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 14626841,
       "digest": "sha256:87c00be4ffdac3bf4a3bf060ac460ab32ad2faf3a5356f98cf255e3d04249dc1",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-07T19:00:23Z",
       "updated_at": "2026-12-07T19:00:24Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_386.apk"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 13985470,
       "digest": "sha256:6407dbf4b329eb4264a39a946d24cf0049e7d2feeb9410f5d48fc74617d287f6",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T19:00:24Z",
       "updated_at": "2026-12-07T19:00:25Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_386.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 13155279,
       "digest": "sha256:1391e926430e0c5c40fa2de42fa710c9bd0ad55a84890077ecf55d7b5b795455",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-07T19:00:29Z",
       "updated_at": "2026-12-07T19:00:30Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_386.pkg.tar.zst"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 13989101,
       "digest": "sha256:e24ebeaed3edd40312ad54ded79fce56e19401698ed9dedd0e740f7f7936de08",
-      "download_count": 12,
+      "download_count": 88,
       "created_at": "2026-12-07T19:00:17Z",
       "updated_at": "2026-12-07T19:00:18Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_386.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 15550502,
       "digest": "sha256:d122a18945210cc4ee71307f6cc0b81194b5c1d1953e8ee3f700d919a1a39eed",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-07T19:00:22Z",
       "updated_at": "2026-12-07T19:00:23Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_amd64.apk"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 14890746,
       "digest": "sha256:6d85b0ec5d6c918b3bfa2b17cdec187c1df6089fba5abc20992fcc47d3fe8598",
-      "download_count": 10,
+      "download_count": 17,
       "created_at": "2026-12-07T19:00:25Z",
       "updated_at": "2026-12-07T19:00:26Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14109434,
       "digest": "sha256:a22502b57d471acf87f4268bfecbb70c66caf5dedcb154a47087042f564f2930",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-07T19:00:27Z",
       "updated_at": "2026-12-07T19:00:28Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_amd64.pkg.tar.zst"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 14894654,
       "digest": "sha256:59e9fd1fd3f93b25bfdf36d414be51185574f87523e3ce41c4cb9a3eafb65a7d",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T19:00:26Z",
       "updated_at": "2026-12-07T19:00:27Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_amd64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 14888800,
       "digest": "sha256:10565b159bdca83e9d663faa1e4589255f311cfaf9afa2a4a98dd16c36d52e34",
-      "download_count": 494,
+      "download_count": 1426,
       "created_at": "2026-12-07T19:00:17Z",
       "updated_at": "2026-12-07T19:00:18Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 13775830,
       "digest": "sha256:05dc272f0554ed450d323ecf354ed9b96cbebdd2dd007ad25af192b86085803e",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T19:00:24Z",
       "updated_at": "2026-12-07T19:00:26Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_arm64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 13779182,
       "digest": "sha256:46af4d66cb2b9aaef32b23c17e393b6f85a8edb5d2590a08990e3cc384179116",
-      "download_count": 39,
+      "download_count": 182,
       "created_at": "2026-12-07T19:00:17Z",
       "updated_at": "2026-12-07T19:00:18Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_arm64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 13976242,
       "digest": "sha256:fc9eb0985cf19ae0fba3a5cf751d05ddbe7e29c6469dd827b288e0d638670bc7",
-      "download_count": 11,
+      "download_count": 83,
       "created_at": "2026-12-07T19:00:17Z",
       "updated_at": "2026-12-07T19:00:18Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_linux_armv6.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 15753607,
       "digest": "sha256:4637f038c4fe9740bd032131d10b9bd8bb8d96b4cf6b25fef72ac82323f9f451",
-      "download_count": 77,
+      "download_count": 241,
       "created_at": "2026-12-07T19:00:19Z",
       "updated_at": "2026-12-07T19:00:21Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_macos_amd64.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 14616174,
       "digest": "sha256:dcfdd72c299805df01365d1e19010722a48039370ff3c2f333026f9f98282a3c",
-      "download_count": 1793,
+      "download_count": 4045,
       "created_at": "2026-12-07T19:00:19Z",
       "updated_at": "2026-12-07T19:00:20Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_macos_arm64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14592915,
       "digest": "sha256:77906d200022842a0efef235982ff8fdba584a29e6626ef8f2b2dce1f35b82fe",
-      "download_count": 33,
+      "download_count": 138,
       "created_at": "2026-12-07T19:00:19Z",
       "updated_at": "2026-12-07T19:00:21Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_windows_386.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 15318946,
       "digest": "sha256:85e6f4bc94d3d3ac5218b70aa919ad5c01c62e8559f71a0efb498017ce6c22b2",
-      "download_count": 321,
+      "download_count": 887,
       "created_at": "2026-12-07T19:00:20Z",
       "updated_at": "2026-12-07T19:00:21Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_windows_amd64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 13907514,
       "digest": "sha256:b0da5da0fb4a5ea7d3a093bfa1d0722d18e816305e47f4181227684d042952e4",
-      "download_count": 29,
+      "download_count": 123,
       "created_at": "2026-12-07T19:00:21Z",
       "updated_at": "2026-12-07T19:00:22Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.17.0/ant_2.17.0_windows_arm64.zip"
