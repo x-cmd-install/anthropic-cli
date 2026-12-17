@@ -14,14 +14,14 @@ x install anthropic-cli
 
 ## 代码洞察
 
-合计: **108,966** 行代码（覆盖前 5 种语言、共 **623** 个文件）。
+合计: **110,307** 行代码（覆盖前 5 种语言、共 **630** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 105,653 | 6,949 | 9,796 | 558 |
+| Go | 106,971 | 6,971 | 9,907 | 564 |
 | Yaml | 1,399 | 186 | 15 | 43 |
 | Sh | 1,007 | 285 | 71 | 8 |
-| Bash | 324 | 50 | 82 | 12 |
+| Bash | 347 | 54 | 91 | 13 |
 | Json | 212 | 0 | 0 | 2 |
 
 ## 源代码
@@ -32,58 +32,58 @@ x install anthropic-cli
 
 ## 发布
 
-- **最新版本**: `v2.20.0` (2026-12-14)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v2.21.0` (2026-12-16)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 25 个
 
 ## 流行度
 
-- **Star**: 775 · **Fork**: 141 · **开放 issue**: 0 · **贡献者**: 26
+- **Star**: 779 · **Fork**: 142 · **开放 issue**: 0 · **贡献者**: 27
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 64 · **开放 PR**: 23 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 1036
+- **发布数**: 86 · **已合并 PR**: 64 · **开放 PR**: 24 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 1063
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 15 | 0 | 6 | 0 | 0 | 211 |
-| last60d | 2026-10-16 | 29 | 0 | 9 | 0 | 0 | 426 |
-| 90d | 2026-09-16 | 39 | 6 | 12 | 0 | 0 | 570 |
-| last180d | 2026-06-18 | 64 | 32 | 19 | 0 | 0 | 759 |
-| 360d | 2025-12-20 | 85 | 64 | 23 | 0 | 0 | 950 |
-| last720d | 2024-12-25 | 85 | 64 | 23 | 0 | 0 | 1036 |
+| 30d | 2026-11-17 | 15 | 0 | 7 | 0 | 0 | 236 |
+| last60d | 2026-10-18 | 30 | 0 | 9 | 0 | 0 | 451 |
+| 90d | 2026-09-18 | 40 | 5 | 13 | 0 | 0 | 595 |
+| last180d | 2026-06-20 | 65 | 32 | 20 | 0 | 0 | 784 |
+| 360d | 2025-12-22 | 86 | 64 | 24 | 0 | 0 | 975 |
+| last720d | 2024-12-27 | 86 | 64 | 24 | 0 | 0 | 1063 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ant_2.20.0_checksums.txt](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_checksums.txt) | 2.2 KiB | `other` |
-| [ant_2.20.0_linux_386.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_386.apk) | 14.3 MiB | `other` |
-| [ant_2.20.0_linux_386.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_386.deb) | 13.6 MiB | `other` |
-| [ant_2.20.0_linux_386.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_386.pkg.tar.zst) | 12.8 MiB | `other` |
-| [ant_2.20.0_linux_386.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_386.rpm) | 13.6 MiB | `other` |
-| [ant_2.20.0_linux_386.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_386.tar.gz) | 13.6 MiB | `native/unknown` |
-| [ant_2.20.0_linux_amd64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_amd64.apk) | 15.1 MiB | `native/linux/x64` |
-| [ant_2.20.0_linux_amd64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_amd64.deb) | 14.5 MiB | `native/linux/x64` |
-| [ant_2.20.0_linux_amd64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_amd64.pkg.tar.zst) | 13.7 MiB | `native/linux/x64` |
-| [ant_2.20.0_linux_amd64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_amd64.rpm) | 14.5 MiB | `native/linux/x64` |
-| [ant_2.20.0_linux_amd64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_amd64.tar.gz) | 14.5 MiB | `native/linux/x64` |
-| [ant_2.20.0_linux_arm64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_arm64.apk) | 13.9 MiB | `native/linux/arm64` |
-| [ant_2.20.0_linux_arm64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_arm64.deb) | 13.4 MiB | `native/linux/arm64` |
-| [ant_2.20.0_linux_arm64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_arm64.pkg.tar.zst) | 12.7 MiB | `native/linux/arm64` |
-| [ant_2.20.0_linux_arm64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_arm64.rpm) | 13.4 MiB | `native/linux/arm64` |
-| [ant_2.20.0_linux_arm64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_arm64.tar.gz) | 13.4 MiB | `native/linux/arm64` |
-| [ant_2.20.0_linux_armv6.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_armv6.apk) | 14.2 MiB | `native/linux/arm` |
-| [ant_2.20.0_linux_armv6.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_armv6.deb) | 13.7 MiB | `native/linux/arm` |
-| [ant_2.20.0_linux_armv6.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_armv6.rpm) | 13.6 MiB | `native/linux/arm` |
-| [ant_2.20.0_linux_armv6.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_linux_armv6.tar.gz) | 13.7 MiB | `native/linux/arm` |
-| [ant_2.20.0_macos_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_macos_amd64.zip) | 15.4 MiB | `native/darwin/x64` |
-| [ant_2.20.0_macos_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_macos_arm64.zip) | 14.3 MiB | `native/darwin/arm64` |
-| [ant_2.20.0_windows_386.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_windows_386.zip) | 14.2 MiB | `native/win/x64` |
-| [ant_2.20.0_windows_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_windows_amd64.zip) | 14.9 MiB | `native/win/x64` |
-| [ant_2.20.0_windows_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.20.0/ant_2.20.0_windows_arm64.zip) | 13.6 MiB | `native/win/arm64` |
+| [ant_2.21.0_checksums.txt](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_checksums.txt) | 2.2 KiB | `other` |
+| [ant_2.21.0_linux_386.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_386.apk) | 13.6 MiB | `other` |
+| [ant_2.21.0_linux_386.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_386.deb) | 13.1 MiB | `other` |
+| [ant_2.21.0_linux_386.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_386.pkg.tar.zst) | 12.4 MiB | `other` |
+| [ant_2.21.0_linux_386.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_386.rpm) | 13.1 MiB | `other` |
+| [ant_2.21.0_linux_386.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_386.tar.gz) | 13.1 MiB | `native/unknown` |
+| [ant_2.21.0_linux_amd64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_amd64.apk) | 14.5 MiB | `native/linux/x64` |
+| [ant_2.21.0_linux_amd64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_amd64.deb) | 13.9 MiB | `native/linux/x64` |
+| [ant_2.21.0_linux_amd64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_amd64.pkg.tar.zst) | 13.3 MiB | `native/linux/x64` |
+| [ant_2.21.0_linux_amd64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_amd64.rpm) | 13.9 MiB | `native/linux/x64` |
+| [ant_2.21.0_linux_amd64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_amd64.tar.gz) | 13.9 MiB | `native/linux/x64` |
+| [ant_2.21.0_linux_arm64.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_arm64.apk) | 13.3 MiB | `native/linux/arm64` |
+| [ant_2.21.0_linux_arm64.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_arm64.deb) | 12.9 MiB | `native/linux/arm64` |
+| [ant_2.21.0_linux_arm64.pkg.tar.zst](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_arm64.pkg.tar.zst) | 12.2 MiB | `native/linux/arm64` |
+| [ant_2.21.0_linux_arm64.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_arm64.rpm) | 12.8 MiB | `native/linux/arm64` |
+| [ant_2.21.0_linux_arm64.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_arm64.tar.gz) | 12.9 MiB | `native/linux/arm64` |
+| [ant_2.21.0_linux_armv6.apk](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_armv6.apk) | 13.6 MiB | `native/linux/arm` |
+| [ant_2.21.0_linux_armv6.deb](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_armv6.deb) | 13.1 MiB | `native/linux/arm` |
+| [ant_2.21.0_linux_armv6.rpm](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_armv6.rpm) | 13.1 MiB | `native/linux/arm` |
+| [ant_2.21.0_linux_armv6.tar.gz](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_linux_armv6.tar.gz) | 13.1 MiB | `native/linux/arm` |
+| [ant_2.21.0_macos_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_macos_amd64.zip) | 14.7 MiB | `native/darwin/x64` |
+| [ant_2.21.0_macos_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_macos_arm64.zip) | 13.6 MiB | `native/darwin/arm64` |
+| [ant_2.21.0_windows_386.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_windows_386.zip) | 13.6 MiB | `native/win/x64` |
+| [ant_2.21.0_windows_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_windows_amd64.zip) | 14.3 MiB | `native/win/x64` |
+| [ant_2.21.0_windows_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.21.0/ant_2.21.0_windows_arm64.zip) | 13.0 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -94,4 +94,4 @@ anthropic-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:42:58Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T10:20:25Z._
