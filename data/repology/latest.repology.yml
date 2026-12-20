@@ -4,7 +4,7 @@
   visiblename: anthropic-cli-bin
   version: 2.19.0
   origversion: 2.19.0-1
-  status: newest
+  status: outdated
   summary: The official CLI for the Claude API (ant)
   maintainers:
     - dariobanfi@aur
@@ -14,7 +14,7 @@
   srcname: misc/anthropic-cli
   binname: anthropic-cli
   visiblename: misc/anthropic-cli
-  version: 2.19.0
+  version: 2.22.0
   origversion: null
   status: newest
   summary: Command line tool for the Claude API
