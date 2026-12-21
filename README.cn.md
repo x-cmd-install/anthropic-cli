@@ -38,7 +38,7 @@ x install anthropic-cli
 
 ## 流行度
 
-- **Star**: 784 · **Fork**: 145 · **开放 issue**: 0 · **贡献者**: 27
+- **Star**: 788 · **Fork**: 146 · **开放 issue**: 0 · **贡献者**: 27
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install anthropic-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 14 | 0 | 10 | 0 | 0 | 259 |
-| last60d | 2026-10-21 | 29 | 0 | 12 | 0 | 0 | 474 |
-| 90d | 2026-09-21 | 40 | 5 | 16 | 0 | 0 | 618 |
-| last180d | 2026-06-23 | 66 | 32 | 22 | 0 | 0 | 807 |
-| 360d | 2025-12-25 | 87 | 64 | 27 | 0 | 0 | 998 |
-| last720d | 2024-12-30 | 87 | 64 | 27 | 0 | 0 | 1088 |
+| 30d | 2026-11-21 | 13 | 0 | 10 | 0 | 0 | 221 |
+| last60d | 2026-10-22 | 27 | 0 | 12 | 0 | 0 | 423 |
+| 90d | 2026-09-22 | 40 | 4 | 16 | 0 | 0 | 594 |
+| last180d | 2026-06-24 | 66 | 32 | 22 | 0 | 0 | 798 |
+| 360d | 2025-12-26 | 87 | 64 | 27 | 0 | 0 | 998 |
+| last720d | 2024-12-31 | 87 | 64 | 27 | 0 | 0 | 1088 |
 
 ## Release 资产
 
@@ -85,10 +85,6 @@ x install anthropic-cli
 | [ant_2.22.0_windows_amd64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_windows_amd64.zip) | 14.3 MiB | `native/win/x64` |
 | [ant_2.22.0_windows_arm64.zip](https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_windows_arm64.zip) | 13.0 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/anthropic-cli) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 anthropic-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `anthropic-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -98,4 +94,4 @@ anthropic-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T06:05:44Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:31:45Z._
