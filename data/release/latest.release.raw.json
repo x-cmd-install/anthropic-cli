@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2262,
       "digest": "sha256:f106dfe12bff19e95410426a526904a306b156052ad5d7a2392f3ff4ae9e2f6a",
-      "download_count": 1823,
+      "download_count": 3279,
       "created_at": "2026-12-18T19:49:14Z",
       "updated_at": "2026-12-18T19:49:14Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 14354948,
       "digest": "sha256:5e7af2335c8a1143363e6242736b525320986df23e7df425898a861c487a75da",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-18T19:49:06Z",
       "updated_at": "2026-12-18T19:49:08Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_386.apk"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 13728787,
       "digest": "sha256:4438b33dbebe22b0753ae17684b1589ebec60dad9b623d7cbe1a87547a5eaf53",
-      "download_count": 146,
+      "download_count": 243,
       "created_at": "2026-12-18T19:49:02Z",
       "updated_at": "2026-12-18T19:49:03Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_386.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 14585570,
       "digest": "sha256:da01e2f562588ffb569f1a38cd7312a8b99be877f6662c7dd4e9a3f3f06afa98",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-18T19:49:10Z",
       "updated_at": "2026-12-18T19:49:12Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 14594022,
       "digest": "sha256:81c0a962d1650654a83aa63cee6e640745f3c57af3505f24972cf76427380e6a",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-18T19:49:10Z",
       "updated_at": "2026-12-18T19:49:12Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_amd64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 14590575,
       "digest": "sha256:7a00bcb6e93889183791327e43d07fa81f8590ab738adfa15b2ee825d2289c1c",
-      "download_count": 1429,
+      "download_count": 2726,
       "created_at": "2026-12-18T19:49:02Z",
       "updated_at": "2026-12-18T19:49:03Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 13506466,
       "digest": "sha256:7ea4f24c91240f71e42754f13808a50614f138ce64ebef908e7605b0d21b1065",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-18T19:49:09Z",
       "updated_at": "2026-12-18T19:49:11Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_arm64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 13510688,
       "digest": "sha256:ab6065318c9ac7f85aa33521952191637dc595cca9bad250a5067478623eeb0c",
-      "download_count": 272,
+      "download_count": 526,
       "created_at": "2026-12-18T19:49:02Z",
       "updated_at": "2026-12-18T19:49:03Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_arm64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 13787891,
       "digest": "sha256:6668b071ef67d416341f6e09a7c734f8929cdbe2495cdd3b5db1a247d406927e",
-      "download_count": 145,
+      "download_count": 242,
       "created_at": "2026-12-18T19:49:02Z",
       "updated_at": "2026-12-18T19:49:05Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_armv6.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 15432739,
       "digest": "sha256:530c93aedac6cf7dbfe2c33b006b1f961da351cc704d840aaa392946a934a33f",
-      "download_count": 313,
+      "download_count": 536,
       "created_at": "2026-12-18T19:49:04Z",
       "updated_at": "2026-12-18T19:49:05Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_macos_amd64.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 14324687,
       "digest": "sha256:d0598da4803043b6e12e3fbfb39cf6eef3fab8c68d8c4ada68f86d61d59cc9a6",
-      "download_count": 3769,
+      "download_count": 6176,
       "created_at": "2026-12-18T19:49:04Z",
       "updated_at": "2026-12-18T19:49:06Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_macos_arm64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14319057,
       "digest": "sha256:f7500a5d5f2e120abe43c184e3c315084bc69152b72aca0ec637fe4c1ec205d1",
-      "download_count": 189,
+      "download_count": 301,
       "created_at": "2026-12-18T19:49:06Z",
       "updated_at": "2026-12-18T19:49:07Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_windows_386.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 15011630,
       "digest": "sha256:4d729b79dc409859f4e72a3dfbdf8bd0a78a176e8ef5d764ce91979f6d2b5084",
-      "download_count": 737,
+      "download_count": 1310,
       "created_at": "2026-12-18T19:49:05Z",
       "updated_at": "2026-12-18T19:49:07Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_windows_amd64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 13636392,
       "digest": "sha256:7fe84c1a4ff1548e0f66bcdafb04bc862fda50ff2cdd78a65bae31dce83a3435",
-      "download_count": 215,
+      "download_count": 351,
       "created_at": "2026-12-18T19:49:04Z",
       "updated_at": "2026-12-18T19:49:05Z",
       "browser_download_url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_windows_arm64.zip"
