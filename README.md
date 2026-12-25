@@ -38,7 +38,7 @@ Total: **120,792** lines of code across **684** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 793 · **Forks**: 148 · **Open issues**: 0 · **Contributors**: 27
+- **Stars**: 795 · **Forks**: 148 · **Open issues**: 0 · **Contributors**: 27
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **120,792** lines of code across **684** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 14 | 0 | 16 | 0 | 0 | 251 |
-| last60d | 2026-10-25 | 27 | 0 | 19 | 0 | 0 | 453 |
-| 90d | 2026-09-25 | 41 | 4 | 20 | 0 | 0 | 624 |
-| last180d | 2026-06-27 | 67 | 31 | 29 | 0 | 0 | 828 |
-| 360d | 2025-12-29 | 89 | 64 | 34 | 0 | 0 | 1028 |
-| last720d | 2025-01-03 | 89 | 64 | 34 | 0 | 0 | 1122 |
+| 30d | 2026-11-25 | 12 | 0 | 16 | 0 | 0 | 251 |
+| last60d | 2026-10-26 | 27 | 0 | 18 | 0 | 0 | 453 |
+| 90d | 2026-09-26 | 41 | 4 | 20 | 0 | 0 | 624 |
+| last180d | 2026-06-28 | 67 | 31 | 29 | 0 | 0 | 828 |
+| 360d | 2025-12-30 | 89 | 64 | 34 | 0 | 0 | 1028 |
+| last720d | 2025-01-04 | 89 | 64 | 34 | 0 | 0 | 1122 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for anthropic-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:18:35Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:54Z._
